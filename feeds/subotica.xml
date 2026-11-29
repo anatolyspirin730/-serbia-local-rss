@@ -5,7 +5,13 @@
     <link>https://www.subotica.com/vesti</link>
     <description>Новости: Subotica.com — Vesti</description>
     <language>sr</language>
-    <lastBuildDate>Sat, 28 Nov 2026 20:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0100</lastBuildDate>
+    <item>
+      <title>Promovisana zbirka „Srbinu blagorodnog duha“ Miluna Đačića</title>
+      <link>https://www.subotica.com/vesti/promovisana-zbirka-srbinu-blagorodnog-duha-miluna-dacica-id55577.html</link>
+      <guid isPermaLink="true">https://www.subotica.com/vesti/promovisana-zbirka-srbinu-blagorodnog-duha-miluna-dacica-id55577.html</guid>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0100</pubDate>
+    </item>
     <item>
       <title>Upaljena prva adventska sveća na gradskom trgu</title>
       <link>https://www.subotica.com/vesti/upaljena-prva-adventska-sveca-na-gradskom-trgu-id55578.html</link>
@@ -13,16 +19,16 @@
       <pubDate>Sat, 28 Nov 2026 18:00:00 +0100</pubDate>
     </item>
     <item>
-      <title>Odbojka: Šampion pao u Dudovoj šumi! Spartak posle pet setova slavio protiv Radničkog</title>
-      <link>https://www.subotica.com/vesti/odbojka-sampion-pao-u-dudovoj-sumi-spartak-posle-pet-setova-slavio-protiv-radnickog-id55575.html</link>
-      <guid isPermaLink="true">https://www.subotica.com/vesti/odbojka-sampion-pao-u-dudovoj-sumi-spartak-posle-pet-setova-slavio-protiv-radnickog-id55575.html</guid>
-      <pubDate>Sat, 28 Nov 2026 10:37:00 +0100</pubDate>
-    </item>
-    <item>
       <title>Ugostitelji spremni za doček Nove godine: Bogata ponuda, poznati izvođači i zabava do jutra</title>
       <link>https://www.subotica.com/vesti/ugostitelji-spremni-za-docek-nove-godine-bogata-ponuda-poznati-izvodjaci-i-zabava-do-jutra-id55547.html</link>
       <guid isPermaLink="true">https://www.subotica.com/vesti/ugostitelji-spremni-za-docek-nove-godine-bogata-ponuda-poznati-izvodjaci-i-zabava-do-jutra-id55547.html</guid>
       <pubDate>Sat, 28 Nov 2026 12:00:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Odbojka: Šampion pao u Dudovoj šumi! Spartak posle pet setova slavio protiv Radničkog</title>
+      <link>https://www.subotica.com/vesti/odbojka-sampion-pao-u-dudovoj-sumi-spartak-posle-pet-setova-slavio-protiv-radnickog-id55575.html</link>
+      <guid isPermaLink="true">https://www.subotica.com/vesti/odbojka-sampion-pao-u-dudovoj-sumi-spartak-posle-pet-setova-slavio-protiv-radnickog-id55575.html</guid>
+      <pubDate>Sat, 28 Nov 2026 10:37:00 +0100</pubDate>
     </item>
     <item>
       <title>Stiže jači mraz: Početkom decembra dnevna temperatura oko nule</title>
@@ -145,16 +151,10 @@
       <pubDate>Wed, 25 Nov 2026 12:33:00 +0100</pubDate>
     </item>
     <item>
-      <title>Baletska škola „Raičević“ obeležava 36 godina rada – donatorski koncert 6. decembra</title>
-      <link>https://www.subotica.com/vesti/baletska-skola-raicevic-obelezava-36-godina-rada-donatorski-koncert-6-decembra-id55541.html</link>
-      <guid isPermaLink="true">https://www.subotica.com/vesti/baletska-skola-raicevic-obelezava-36-godina-rada-donatorski-koncert-6-decembra-id55541.html</guid>
-      <pubDate>Wed, 25 Nov 2026 10:47:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Policija razrešila dve teške krađe - pljačku menjačnice i obijanje vozila</title>
-      <link>https://www.subotica.com/vesti/policija-razresila-dve-teske-kradje-pljacku-menjacnice-i-obijanje-vozila-id55500.html</link>
-      <guid isPermaLink="true">https://www.subotica.com/vesti/policija-razresila-dve-teske-kradje-pljacku-menjacnice-i-obijanje-vozila-id55500.html</guid>
-      <pubDate>Fri, 20 Nov 2026 10:41:00 +0100</pubDate>
+      <title>Fudbal: TSC golom Nemanja Nikolića savladao Spartak</title>
+      <link>https://www.subotica.com/vesti/fudbal-tsc-golom-nemanja-nikolica-savladao-spartak-id55508.html</link>
+      <guid isPermaLink="true">https://www.subotica.com/vesti/fudbal-tsc-golom-nemanja-nikolica-savladao-spartak-id55508.html</guid>
+      <pubDate>Sun, 22 Nov 2026 10:23:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
