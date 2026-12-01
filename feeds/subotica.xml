@@ -5,7 +5,13 @@
     <link>https://www.subotica.com/vesti</link>
     <description>Новости: Subotica.com — Vesti</description>
     <language>sr</language>
-    <lastBuildDate>Mon, 30 Nov 2026 12:47:00 +0100</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:00:00 +0100</lastBuildDate>
+    <item>
+      <title>Decembar donosi ledena jutra, maglu i poledicu – bez značajnijeg otopljenja</title>
+      <link>https://www.subotica.com/vesti/decembar-donosi-ledena-jutra-maglu-i-poledicu-bez-znacajnijeg-otopljenja-id55593.html</link>
+      <guid isPermaLink="true">https://www.subotica.com/vesti/decembar-donosi-ledena-jutra-maglu-i-poledicu-bez-znacajnijeg-otopljenja-id55593.html</guid>
+      <pubDate>Mon, 30 Nov 2026 20:00:00 +0100</pubDate>
+    </item>
     <item>
       <title>Veslanje: Medalje i sportski uspesi obeležili godinu kluba „Palić“</title>
       <link>https://www.subotica.com/vesti/veslanje-medalje-i-sportski-uspesi-obelezili-godinu-kluba-palic-id55589.html</link>
@@ -143,12 +149,6 @@
       <link>https://www.subotica.com/vesti/otvorena-vrata-hpv-imunizacije-od-30-novembra-do-4-decembra-id55566.html</link>
       <guid isPermaLink="true">https://www.subotica.com/vesti/otvorena-vrata-hpv-imunizacije-od-30-novembra-do-4-decembra-id55566.html</guid>
       <pubDate>Fri, 27 Nov 2026 12:19:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Kuda za vikend? Donosimo pregled dešavanja u gradu i okolini</title>
-      <link>https://www.subotica.com/vesti/kuda-za-vikend-donosimo-pregled-desavanja-u-gradu-i-okolini-id55564.html</link>
-      <guid isPermaLink="true">https://www.subotica.com/vesti/kuda-za-vikend-donosimo-pregled-desavanja-u-gradu-i-okolini-id55564.html</guid>
-      <pubDate>Fri, 27 Nov 2026 09:52:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
