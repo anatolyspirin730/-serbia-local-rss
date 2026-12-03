@@ -5,7 +5,25 @@
     <link>https://suboticke.rs/tema/srbija/vesti/</link>
     <description>Новости: Subotičke — Vesti</description>
     <language>sr</language>
-    <lastBuildDate>Tue, 01 Dec 2026 14:46:02 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 12:44:10 +0100</lastBuildDate>
+    <item>
+      <title>Koliko ste zadovoljni autobuskim prevozom u Subotici? Anketa je otvorena do 31. decembra</title>
+      <link>https://suboticke.rs/anketa-javni-prevoz-subotica/</link>
+      <guid isPermaLink="true">https://suboticke.rs/anketa-javni-prevoz-subotica/</guid>
+      <pubDate>Wed, 02 Dec 2026 12:44:10 +0100</pubDate>
+    </item>
+    <item>
+      <title>NLS i DZVM podneli krivičnu prijavu zbog Akvaparka na Paliću</title>
+      <link>https://suboticke.rs/krivicna-prijava-akvapark-palic/</link>
+      <guid isPermaLink="true">https://suboticke.rs/krivicna-prijava-akvapark-palic/</guid>
+      <pubDate>Wed, 02 Dec 2026 12:32:16 +0100</pubDate>
+    </item>
+    <item>
+      <title>2. decembar: Mraz, moguća poledica i deo centra bez vode</title>
+      <link>https://suboticke.rs/servisne-informacije-subotica-2-decembar-2026/</link>
+      <guid isPermaLink="true">https://suboticke.rs/servisne-informacije-subotica-2-decembar-2026/</guid>
+      <pubDate>Wed, 02 Dec 2026 09:43:20 +0100</pubDate>
+    </item>
     <item>
       <title>Od 3. decembra u Subotici počinje sa radom Privremeno prihvatilište za ugrožene građane</title>
       <link>https://suboticke.rs/privremeno-prihvatiliste-subotica-3-decembar-2026/</link>
@@ -193,28 +211,10 @@
       <pubDate>Tue, 24 Nov 2026 09:26:22 +0100</pubDate>
     </item>
     <item>
-      <title>Od komšijskog ručka do obnove Starog parka: Mišićevo sprema program za 2027.</title>
-      <link>https://suboticke.rs/misicevo-program-2027-donacije/</link>
-      <guid isPermaLink="true">https://suboticke.rs/misicevo-program-2027-donacije/</guid>
-      <pubDate>Mon, 23 Nov 2026 13:06:58 +0100</pubDate>
-    </item>
-    <item>
-      <title>Winterfest u Subotici počinje 5. decembra, ove godine sa dve gastro zone</title>
-      <link>https://suboticke.rs/winterfest-u-subotici-pocinje-5-decembra/</link>
-      <guid isPermaLink="true">https://suboticke.rs/winterfest-u-subotici-pocinje-5-decembra/</guid>
-      <pubDate>Mon, 23 Nov 2026 12:49:17 +0100</pubDate>
-    </item>
-    <item>
-      <title>Rezultati ponovljenog glasanja u Subotici: Mađarska sloga dobila 155 glasova, lista Mirka Bajića sedam</title>
-      <link>https://suboticke.rs/rezultati-ponovljenog-glasanja-subotica-22-novembar-2026/</link>
-      <guid isPermaLink="true">https://suboticke.rs/rezultati-ponovljenog-glasanja-subotica-22-novembar-2026/</guid>
-      <pubDate>Mon, 23 Nov 2026 10:53:44 +0100</pubDate>
-    </item>
-    <item>
-      <title>U Severnobačkom okrugu ove godine otkrivene tri HIV infekcije, testiranje u Subotici je besplatno</title>
-      <link>https://suboticke.rs/hiv-subotica-besplatno-testiranje-2026/</link>
-      <guid isPermaLink="true">https://suboticke.rs/hiv-subotica-besplatno-testiranje-2026/</guid>
-      <pubDate>Tue, 01 Dec 2026 10:24:20 +0100</pubDate>
+      <title>Kuda danas u Subotici i na Paliću: „Šinjel“, izložba božićnjaka i filmovi u tri bioskopa</title>
+      <link>https://suboticke.rs/desavanja-subotica-palic-2-decembar-2026/</link>
+      <guid isPermaLink="true">https://suboticke.rs/desavanja-subotica-palic-2-decembar-2026/</guid>
+      <pubDate>Wed, 02 Dec 2026 11:52:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
