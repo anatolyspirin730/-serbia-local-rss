@@ -5,7 +5,7 @@
     <link>https://www.subotica.com/vesti</link>
     <description>Новости: Subotica.com — Vesti</description>
     <language>sr</language>
-    <lastBuildDate>Fri, 04 Dec 2026 14:41:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:00:00 +0100</lastBuildDate>
     <item>
       <title>Vikend u Subotici: Počinje Winterfest, na Paliću Trka Deda Mrazova, u gradu koncerti, predstave i izložbe</title>
       <link>https://www.subotica.com/vesti/vikend-u-subotici-pocinje-winterfest-na-palicu-trka-deda-mrazova-u-gradu-koncerti-predstave-i-izlozbe-id55634.html</link>
@@ -19,16 +19,22 @@
       <pubDate>Fri, 04 Dec 2026 11:38:00 +0100</pubDate>
     </item>
     <item>
-      <title>Koncert „Duhom ljubavi“ okupio izvođače i pesnike u Gradskoj kući</title>
-      <link>https://www.subotica.com/vesti/koncert-duhom-ljubavi-okupio-izvodjace-i-pesnike-u-gradskoj-kuci-id55630.html</link>
-      <guid isPermaLink="true">https://www.subotica.com/vesti/koncert-duhom-ljubavi-okupio-izvodjace-i-pesnike-u-gradskoj-kuci-id55630.html</guid>
-      <pubDate>Fri, 04 Dec 2026 10:01:00 +0100</pubDate>
+      <title>Hladan i uglavnom oblačan vikend, jutarnji mraz i početkom naredne sedmice</title>
+      <link>https://www.subotica.com/vesti/hladan-i-uglavnom-oblacan-vikend-jutarnji-mraz-i-pocetkom-naredne-sedmice-id55635.html</link>
+      <guid isPermaLink="true">https://www.subotica.com/vesti/hladan-i-uglavnom-oblacan-vikend-jutarnji-mraz-i-pocetkom-naredne-sedmice-id55635.html</guid>
+      <pubDate>Fri, 04 Dec 2026 20:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Ana Prćić nova predsednica Gradskog saveta roditelja, najavljen efikasniji rad po timovima</title>
       <link>https://www.subotica.com/vesti/ana-prcic-nova-predsednica-gradskog-saveta-roditelja-najavljen-efikasniji-rad-po-timovima-id55627.html</link>
       <guid isPermaLink="true">https://www.subotica.com/vesti/ana-prcic-nova-predsednica-gradskog-saveta-roditelja-najavljen-efikasniji-rad-po-timovima-id55627.html</guid>
       <pubDate>Fri, 04 Dec 2026 08:29:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Koncert „Duhom ljubavi“ okupio izvođače i pesnike u Gradskoj kući</title>
+      <link>https://www.subotica.com/vesti/koncert-duhom-ljubavi-okupio-izvodjace-i-pesnike-u-gradskoj-kuci-id55630.html</link>
+      <guid isPermaLink="true">https://www.subotica.com/vesti/koncert-duhom-ljubavi-okupio-izvodjace-i-pesnike-u-gradskoj-kuci-id55630.html</guid>
+      <pubDate>Fri, 04 Dec 2026 10:01:00 +0100</pubDate>
     </item>
     <item>
       <title>Suzana Kujundžić Ostojić jednoglasno izabrana za predsednicu Bunjevačkog nacionalnog saveta, četvrti mandat zaredom</title>
@@ -143,12 +149,6 @@
       <link>https://www.subotica.com/vesti/odbojka-mitrovic-pred-vojvodinu-cilj-je-finale-ali-moramo-ostati-cvrsto-na-zemlji-id55601.html</link>
       <guid isPermaLink="true">https://www.subotica.com/vesti/odbojka-mitrovic-pred-vojvodinu-cilj-je-finale-ali-moramo-ostati-cvrsto-na-zemlji-id55601.html</guid>
       <pubDate>Tue, 01 Dec 2026 13:21:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Najmanji majmuni i kenguri na istom mestu: Zoo vrt bogatiji za nove stanovnike</title>
-      <link>https://www.subotica.com/vesti/najmanji-majmuni-i-kenguri-na-istom-mestu-zoo-vrt-bogatiji-za-nove-stanovnike-id55590.html</link>
-      <guid isPermaLink="true">https://www.subotica.com/vesti/najmanji-majmuni-i-kenguri-na-istom-mestu-zoo-vrt-bogatiji-za-nove-stanovnike-id55590.html</guid>
-      <pubDate>Tue, 01 Dec 2026 09:03:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
