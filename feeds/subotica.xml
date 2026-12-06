@@ -5,7 +5,13 @@
     <link>https://www.subotica.com/vesti</link>
     <description>Новости: Subotica.com — Vesti</description>
     <language>sr</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:00:00 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 10:00:00 +0100</lastBuildDate>
+    <item>
+      <title>Sutra bez vode nekoliko ulica u centru grada</title>
+      <link>https://www.subotica.com/vesti/sutra-bez-vode-nekoliko-ulica-u-centru-grada-id55629.html</link>
+      <guid isPermaLink="true">https://www.subotica.com/vesti/sutra-bez-vode-nekoliko-ulica-u-centru-grada-id55629.html</guid>
+      <pubDate>Sun, 06 Dec 2026 10:00:00 +0100</pubDate>
+    </item>
     <item>
       <title>Subotica u prazničnom ruhu: Otvoren jubilarni „Winterfest“ i zasijala novogodišnja rasveta</title>
       <link>https://www.subotica.com/vesti/subotica-u-praznicnom-ruhu-otvoren-jubilarni-winterfest-i-zasijala-novogodisnja-rasveta-id55637.html</link>
@@ -143,12 +149,6 @@
       <link>https://www.subotica.com/vesti/radovanka-treca-premijerno-izvedena-na-sceni-jadran-id55608.html</link>
       <guid isPermaLink="true">https://www.subotica.com/vesti/radovanka-treca-premijerno-izvedena-na-sceni-jadran-id55608.html</guid>
       <pubDate>Wed, 02 Dec 2026 12:30:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Besplatna kontrola zdravlja sutra u naselju Bikovo</title>
-      <link>https://www.subotica.com/vesti/besplatna-kontrola-zdravlja-sutra-u-naselju-bikovo-id55609.html</link>
-      <guid isPermaLink="true">https://www.subotica.com/vesti/besplatna-kontrola-zdravlja-sutra-u-naselju-bikovo-id55609.html</guid>
-      <pubDate>Wed, 02 Dec 2026 08:49:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
