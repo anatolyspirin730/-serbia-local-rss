@@ -5,7 +5,13 @@
     <link>https://www.subotica.com/vesti</link>
     <description>Новости: Subotica.com — Vesti</description>
     <language>sr</language>
-    <lastBuildDate>Wed, 09 Dec 2026 20:32:00 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:46:00 +0100</lastBuildDate>
+    <item>
+      <title>Plivanje: Državno prvenstvo na Prozivci, Anja Crevar pliva oproštajnu trku</title>
+      <link>https://www.subotica.com/vesti/plivanje-drzavno-prvenstvo-na-prozivci-anja-crevar-pliva-oprostajnu-trku-id55675.html</link>
+      <guid isPermaLink="true">https://www.subotica.com/vesti/plivanje-drzavno-prvenstvo-na-prozivci-anja-crevar-pliva-oprostajnu-trku-id55675.html</guid>
+      <pubDate>Thu, 10 Dec 2026 07:46:00 +0100</pubDate>
+    </item>
     <item>
       <title>Košarka: Spartak ispisao istoriju – tri vezane evropske pobede i plasman u Top 16!</title>
       <link>https://www.subotica.com/vesti/kosarka-spartak-ispisao-istoriju-tri-vezane-evropske-pobede-i-plasman-u-top-16-id55676.html</link>
@@ -143,18 +149,6 @@
       <link>https://www.subotica.com/vesti/za-sedam-dana-sankcionisano-blizu-600-vozaca-iz-saobracaja-iskljuceno-16-id55647.html</link>
       <guid isPermaLink="true">https://www.subotica.com/vesti/za-sedam-dana-sankcionisano-blizu-600-vozaca-iz-saobracaja-iskljuceno-16-id55647.html</guid>
       <pubDate>Mon, 07 Dec 2026 11:33:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Postepeno otopljenje donosi i kišu, još dva dana opasnost od poledice</title>
-      <link>https://www.subotica.com/vesti/postepeno-otopljenje-donosi-i-kisu-jos-dva-dana-opasnost-od-poledice-id55646.html</link>
-      <guid isPermaLink="true">https://www.subotica.com/vesti/postepeno-otopljenje-donosi-i-kisu-jos-dva-dana-opasnost-od-poledice-id55646.html</guid>
-      <pubDate>Mon, 07 Dec 2026 20:00:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Trka Deda Mrazova okupila više od 3.000 učesnika na Paliću</title>
-      <link>https://www.subotica.com/vesti/trka-deda-mrazova-okupila-vise-od-3-000-ucesnika-na-palicu-id55639.html</link>
-      <guid isPermaLink="true">https://www.subotica.com/vesti/trka-deda-mrazova-okupila-vise-od-3-000-ucesnika-na-palicu-id55639.html</guid>
-      <pubDate>Mon, 07 Dec 2026 07:39:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
