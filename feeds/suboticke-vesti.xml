@@ -5,7 +5,19 @@
     <link>https://suboticke.rs/tema/srbija/vesti/</link>
     <description>Новости: Subotičke — Vesti</description>
     <language>sr</language>
-    <lastBuildDate>Sat, 12 Dec 2026 08:54:58 +0100</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:34:55 +0100</lastBuildDate>
+    <item>
+      <title>Subotica otkazala doček na gradskom trgu, novac će biti preusmeren za pomoć Bariču</title>
+      <link>https://suboticke.rs/otkazan-docek-2027-subotica-pomoc-baricu/</link>
+      <guid isPermaLink="true">https://suboticke.rs/otkazan-docek-2027-subotica-pomoc-baricu/</guid>
+      <pubDate>Sat, 12 Dec 2026 21:34:55 +0100</pubDate>
+    </item>
+    <item>
+      <title>Grad Subotica apeluje na građane da ne organizuju samostalni transport pomoći u Barič</title>
+      <link>https://suboticke.rs/grad-subotica-apel-pomoc-baric-obrenovac/</link>
+      <guid isPermaLink="true">https://suboticke.rs/grad-subotica-apel-pomoc-baric-obrenovac/</guid>
+      <pubDate>Sat, 12 Dec 2026 17:27:57 +0100</pubDate>
+    </item>
     <item>
       <title>Božićna poruka subotičkog biskupa Franje Fazekaša: Vernici su pozvani da budu svedoci mira</title>
       <link>https://suboticke.rs/bozicna-poruka-subotickog-biskupa-franje-fazekasa/</link>
@@ -199,28 +211,10 @@
       <pubDate>Fri, 04 Dec 2026 14:13:03 +0100</pubDate>
     </item>
     <item>
-      <title>Pauza za ručak i sastanak u šetnji: U Subotici o zdravlju zaposlenih</title>
-      <link>https://suboticke.rs/zdravlje-zaposlenih-panel-tezi-ravnotezi-subotica/</link>
-      <guid isPermaLink="true">https://suboticke.rs/zdravlje-zaposlenih-panel-tezi-ravnotezi-subotica/</guid>
-      <pubDate>Fri, 04 Dec 2026 13:39:02 +0100</pubDate>
-    </item>
-    <item>
-      <title>Šta su bajmočke škrinje sačuvale za današnje đake</title>
-      <link>https://suboticke.rs/prica-o-peskiru-u-bajmoku/</link>
-      <guid isPermaLink="true">https://suboticke.rs/prica-o-peskiru-u-bajmoku/</guid>
-      <pubDate>Fri, 04 Dec 2026 12:55:09 +0100</pubDate>
-    </item>
-    <item>
-      <title>Na pregledima „Selu u pohode“ kod 49 građana izmeren povišen pritisak, na očne kontrole malo ko se vratio</title>
-      <link>https://suboticke.rs/selu-u-pohode-subotica-rezultati-pregleda-2026/</link>
-      <guid isPermaLink="true">https://suboticke.rs/selu-u-pohode-subotica-rezultati-pregleda-2026/</guid>
-      <pubDate>Sat, 12 Dec 2026 08:54:58 +0100</pubDate>
-    </item>
-    <item>
-      <title>Arpad Fremond ponovo na čelu Mađarskog nacionalnog saveta, članovi Pokreta izašli pre glasanja</title>
-      <link>https://suboticke.rs/arpad-fremond-ponovo-predsednik-madjarskog-nacionalnog-saveta/</link>
-      <guid isPermaLink="true">https://suboticke.rs/arpad-fremond-ponovo-predsednik-madjarskog-nacionalnog-saveta/</guid>
-      <pubDate>Sat, 12 Dec 2026 08:52:03 +0100</pubDate>
+      <title>Subotica prikuplja pomoć za ugrožene u eksplozijama u Bariču</title>
+      <link>https://suboticke.rs/subotica-humanitarna-pomoc-ugrozenima-baric/</link>
+      <guid isPermaLink="true">https://suboticke.rs/subotica-humanitarna-pomoc-ugrozenima-baric/</guid>
+      <pubDate>Sat, 12 Dec 2026 13:56:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
