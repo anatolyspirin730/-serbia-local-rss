@@ -5,7 +5,13 @@
     <link>https://suboticke.rs/tema/srbija/vesti/</link>
     <description>Новости: Subotičke — Vesti</description>
     <language>sr</language>
-    <lastBuildDate>Sun, 13 Dec 2026 18:45:10 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 20:23:21 +0100</lastBuildDate>
+    <item>
+      <title>Luka Vučinac predlaže da se odbornici odreknu decembarskih naknada za pomoć Bariču, a doček ipak održi</title>
+      <link>https://suboticke.rs/luka-vucinac-odbornicke-naknade-pomoc-baricu-docek-subotica/</link>
+      <guid isPermaLink="true">https://suboticke.rs/luka-vucinac-odbornicke-naknade-pomoc-baricu-docek-subotica/</guid>
+      <pubDate>Sun, 13 Dec 2026 19:25:42 +0100</pubDate>
+    </item>
     <item>
       <title>Northstorm izdvojio 60.000 dinara za decu Vladimira Garića</title>
       <link>https://suboticke.rs/northstorm-pomoc-deci-vladimira-garica/</link>
@@ -205,10 +211,22 @@
       <pubDate>Mon, 07 Dec 2026 09:01:42 +0100</pubDate>
     </item>
     <item>
-      <title>Vežba „DIM 2026“ u Subotici: 24 tima za spasavanje iz zadimljenog objekta</title>
-      <link>https://suboticke.rs/dim-2026-vatrogasna-vezba-subotica/</link>
-      <guid isPermaLink="true">https://suboticke.rs/dim-2026-vatrogasna-vezba-subotica/</guid>
-      <pubDate>Sun, 06 Dec 2026 14:46:57 +0100</pubDate>
+      <title>„Sa svima, a sami“: Razgovor o usamljenosti u Subotici</title>
+      <link>https://suboticke.rs/sa-svima-a-sami-razgovor-o-usamljenosti-u-subotici/</link>
+      <guid isPermaLink="true">https://suboticke.rs/sa-svima-a-sami-razgovor-o-usamljenosti-u-subotici/</guid>
+      <pubDate>Sun, 13 Dec 2026 20:23:21 +0100</pubDate>
+    </item>
+    <item>
+      <title>Subotička Gimnazija druga na prvenstvu Vojvodine u šahu</title>
+      <link>https://suboticke.rs/suboticka-gimnazija-druga-prvenstvo-vojvodine-sah/</link>
+      <guid isPermaLink="true">https://suboticke.rs/suboticka-gimnazija-druga-prvenstvo-vojvodine-sah/</guid>
+      <pubDate>Sun, 13 Dec 2026 19:58:56 +0100</pubDate>
+    </item>
+    <item>
+      <title>Četiri zlata i srebro za veslače Palića na triatlonu u Novom Sadu</title>
+      <link>https://suboticke.rs/veslaci-palica-pet-medalja-triatlon-novi-sad/</link>
+      <guid isPermaLink="true">https://suboticke.rs/veslaci-palica-pet-medalja-triatlon-novi-sad/</guid>
+      <pubDate>Sun, 13 Dec 2026 19:53:34 +0100</pubDate>
     </item>
   </channel>
 </rss>
