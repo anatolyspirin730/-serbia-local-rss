@@ -5,12 +5,18 @@
     <link>https://www.subotica.com/vesti</link>
     <description>Новости: Subotica.com — Vesti</description>
     <language>sr</language>
-    <lastBuildDate>Wed, 16 Dec 2026 14:40:00 +0100</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 20:46:00 +0100</lastBuildDate>
     <item>
-      <title>Pomoć za Barič i bezbednost učenika glavne teme Saveta roditelja</title>
-      <link>https://www.subotica.com/vesti/pomoc-za-baric-i-bezbednost-ucenika-glavne-teme-saveta-roditelja-id55730.html</link>
-      <guid isPermaLink="true">https://www.subotica.com/vesti/pomoc-za-baric-i-bezbednost-ucenika-glavne-teme-saveta-roditelja-id55730.html</guid>
-      <pubDate>Wed, 16 Dec 2026 14:04:00 +0100</pubDate>
+      <title>Odbojka: Spartak ponovo u finalu Kupa Srbije, Subotičani brane trofej!</title>
+      <link>https://www.subotica.com/vesti/odbojka-spartak-ponovo-u-finalu-kupa-srbije-suboticani-brane-trofej-id55734.html</link>
+      <guid isPermaLink="true">https://www.subotica.com/vesti/odbojka-spartak-ponovo-u-finalu-kupa-srbije-suboticani-brane-trofej-id55734.html</guid>
+      <pubDate>Wed, 16 Dec 2026 20:46:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Otvorene prijave za poslodavce za tekuću školsku godinu – prilika za uključivanje u dualno obrazovanje</title>
+      <link>https://www.subotica.com/vesti/otvorene-prijave-za-poslodavce-za-tekucu-skolsku-godinu-prilika-za-ukljucivanje-u-dualno-obrazovanje-id55729.html</link>
+      <guid isPermaLink="true">https://www.subotica.com/vesti/otvorene-prijave-za-poslodavce-za-tekucu-skolsku-godinu-prilika-za-ukljucivanje-u-dualno-obrazovanje-id55729.html</guid>
+      <pubDate>Wed, 16 Dec 2026 13:36:00 +0100</pubDate>
     </item>
     <item>
       <title>Iz jednog brisa otkriva 17 uzročnika infekcija: Novo Multiplex PCR testiranje u Zavodu za javno zdravlje</title>
@@ -29,6 +35,18 @@
       <link>https://www.subotica.com/vesti/deset-zena-kroz-hiljadu-godina-srpske-istorije-id55725.html</link>
       <guid isPermaLink="true">https://www.subotica.com/vesti/deset-zena-kroz-hiljadu-godina-srpske-istorije-id55725.html</guid>
       <pubDate>Wed, 16 Dec 2026 08:43:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Pomoć za Barič i bezbednost učenika glavne teme Saveta roditelja</title>
+      <link>https://www.subotica.com/vesti/pomoc-za-baric-i-bezbednost-ucenika-glavne-teme-saveta-roditelja-id55730.html</link>
+      <guid isPermaLink="true">https://www.subotica.com/vesti/pomoc-za-baric-i-bezbednost-ucenika-glavne-teme-saveta-roditelja-id55730.html</guid>
+      <pubDate>Wed, 16 Dec 2026 14:04:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Promocija edukativne bajke „Zaboravljeni grad“ u Gradskoj biblioteci</title>
+      <link>https://www.subotica.com/vesti/promocija-edukativne-bajke-zaboravljeni-grad-u-gradskoj-biblioteci-id55732.html</link>
+      <guid isPermaLink="true">https://www.subotica.com/vesti/promocija-edukativne-bajke-zaboravljeni-grad-u-gradskoj-biblioteci-id55732.html</guid>
+      <pubDate>Wed, 16 Dec 2026 15:29:00 +0100</pubDate>
     </item>
     <item>
       <title>Isključenja struje za četvrtak (17. decembar)</title>
@@ -133,22 +151,10 @@
       <pubDate>Mon, 14 Dec 2026 12:15:00 +0100</pubDate>
     </item>
     <item>
-      <title>Veslanje: Pet medalja za „Palić” na prvoj proveri pred novu sezonu</title>
-      <link>https://www.subotica.com/vesti/veslanje-pet-medalja-za-palic-na-prvoj-proveri-pred-novu-sezonu-id55706.html</link>
-      <guid isPermaLink="true">https://www.subotica.com/vesti/veslanje-pet-medalja-za-palic-na-prvoj-proveri-pred-novu-sezonu-id55706.html</guid>
-      <pubDate>Mon, 14 Dec 2026 08:20:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Tokom noći ispiranje vodovodne mreže u Aleksandrovu</title>
-      <link>https://www.subotica.com/vesti/tokom-noci-ispiranje-vodovodne-mreze-u-aleksandrovu-id55712.html</link>
-      <guid isPermaLink="true">https://www.subotica.com/vesti/tokom-noci-ispiranje-vodovodne-mreze-u-aleksandrovu-id55712.html</guid>
-      <pubDate>Mon, 14 Dec 2026 14:27:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Isključenja struje za utorak (15. decembar)</title>
-      <link>https://www.subotica.com/vesti/iskljucenja-struje-za-utorak-15-decembar-id55711.html</link>
-      <guid isPermaLink="true">https://www.subotica.com/vesti/iskljucenja-struje-za-utorak-15-decembar-id55711.html</guid>
-      <pubDate>Mon, 14 Dec 2026 14:07:00 +0100</pubDate>
+      <title>Gradski muzej poziva Subotičane da pomognu u čuvanju istorije grada</title>
+      <link>https://www.subotica.com/vesti/gradski-muzej-poziva-suboticane-da-pomognu-u-cuvanju-istorije-grada-id55531.html</link>
+      <guid isPermaLink="true">https://www.subotica.com/vesti/gradski-muzej-poziva-suboticane-da-pomognu-u-cuvanju-istorije-grada-id55531.html</guid>
+      <pubDate>Wed, 25 Nov 2026 11:44:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
