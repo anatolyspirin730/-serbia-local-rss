@@ -59,7 +59,7 @@
     "id": "toplana",
     "status": "fetch_failed",
     "url": "https://toplanasubotica.co.rs/",
-    "error": "HTTPSConnectionPool(host='toplanasubotica.co.rs', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='toplanasubotica.co.rs', port=443) at 0x7f2eb4928750>, 'Connection to toplanasubotica.co.rs timed out. (connect timeout=8)'))"
+    "error": "HTTPSConnectionPool(host='toplanasubotica.co.rs', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='toplanasubotica.co.rs', port=443) at 0x7fd973cefe90>, 'Connection to toplanasubotica.co.rs timed out. (connect timeout=8)'))"
   },
   {
     "id": "suboticagas",
@@ -136,7 +136,7 @@
     "url": "https://anatolyspirin730.github.io/-serbia-local-rss/feeds/subotica.xml",
     "feed": {
       "format": "rss",
-      "items": 24
+      "items": 26
     }
   },
   {
@@ -150,10 +150,12 @@
   },
   {
     "id": "maglocistac-subotica",
-    "status": "needs_custom_parser",
-    "empty_feeds": [],
-    "reason": "No trustworthy dated articles found; no feed fabricated",
-    "next_action": "site-specific parser or official alternate source required"
+    "status": "native_feed_verified",
+    "url": "https://www.maglocistac.rs/feed",
+    "feed": {
+      "format": "rss",
+      "items": 30
+    }
   },
   {
     "id": "suboticke",
@@ -161,7 +163,7 @@
     "url": "https://anatolyspirin730.github.io/-serbia-local-rss/feeds/suboticke-vesti.xml",
     "feed": {
       "format": "rss",
-      "items": 36
+      "items": 35
     }
   },
   {
@@ -205,10 +207,12 @@
   },
   {
     "id": "maglocistac-all",
-    "status": "needs_custom_parser",
-    "empty_feeds": [],
-    "reason": "No trustworthy dated articles found; no feed fabricated",
-    "next_action": "site-specific parser or official alternate source required"
+    "status": "native_feed_verified",
+    "url": "https://www.maglocistac.rs/feed",
+    "feed": {
+      "format": "rss",
+      "items": 30
+    }
   },
   {
     "id": "palic-zoo",
