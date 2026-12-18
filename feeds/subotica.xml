@@ -5,7 +5,7 @@
     <link>https://www.subotica.com/vesti</link>
     <description>Новости: Subotica.com — Vesti</description>
     <language>sr</language>
-    <lastBuildDate>Fri, 18 Dec 2026 15:06:00 +0100</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 20:00:00 +0100</lastBuildDate>
     <item>
       <title>Simfoničari sviraju za Barič: Uz rasprodati Gala koncert, 30. decembra i humanitarni koncert</title>
       <link>https://www.subotica.com/vesti/simfonicari-sviraju-za-baric-uz-rasprodati-gala-koncert-30-decembra-i-humanitarni-koncert-id55759.html</link>
@@ -23,6 +23,12 @@
       <link>https://www.subotica.com/vesti/vucinac-zbog-problema-sa-akva-parkom-gradjani-sigurno-gube-id55753.html</link>
       <guid isPermaLink="true">https://www.subotica.com/vesti/vucinac-zbog-problema-sa-akva-parkom-gradjani-sigurno-gube-id55753.html</guid>
       <pubDate>Fri, 18 Dec 2026 08:30:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Vikend u znaku natprosečno toplog vremena, uz oblake, vetar i povremenu kišu</title>
+      <link>https://www.subotica.com/vesti/vikend-u-znaku-natprosecno-toplog-vremena-uz-oblake-vetar-i-povremenu-kisu-id55761.html</link>
+      <guid isPermaLink="true">https://www.subotica.com/vesti/vikend-u-znaku-natprosecno-toplog-vremena-uz-oblake-vetar-i-povremenu-kisu-id55761.html</guid>
+      <pubDate>Fri, 18 Dec 2026 20:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Izmena trase autobuskih linija 3 i 13 i sutra zbog radova na Majšanskom putu</title>
@@ -143,18 +149,6 @@
       <link>https://www.subotica.com/vesti/pred-odbornicima-budzet-za-2027-godinu-i-planovi-razvoja-grada-id55748.html</link>
       <guid isPermaLink="true">https://www.subotica.com/vesti/pred-odbornicima-budzet-za-2027-godinu-i-planovi-razvoja-grada-id55748.html</guid>
       <pubDate>Wed, 16 Dec 2026 11:21:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Otvorene prijave za poslodavce za tekuću školsku godinu – prilika za uključivanje u dualno obrazovanje</title>
-      <link>https://www.subotica.com/vesti/otvorene-prijave-za-poslodavce-za-tekucu-skolsku-godinu-prilika-za-ukljucivanje-u-dualno-obrazovanje-id55729.html</link>
-      <guid isPermaLink="true">https://www.subotica.com/vesti/otvorene-prijave-za-poslodavce-za-tekucu-skolsku-godinu-prilika-za-ukljucivanje-u-dualno-obrazovanje-id55729.html</guid>
-      <pubDate>Wed, 16 Dec 2026 13:36:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Uhapšeno pet osoba zbog razbojništva i krađe</title>
-      <link>https://www.subotica.com/vesti/uhapseno-pet-osoba-zbog-razbojnistva-i-kradje-id55723.html</link>
-      <guid isPermaLink="true">https://www.subotica.com/vesti/uhapseno-pet-osoba-zbog-razbojnistva-i-kradje-id55723.html</guid>
-      <pubDate>Tue, 15 Dec 2026 17:25:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
