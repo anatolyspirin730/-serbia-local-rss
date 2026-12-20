@@ -71,9 +71,9 @@
   },
   {
     "id": "sutrans",
-    "status": "ssl_error",
+    "status": "fetch_failed",
     "url": "https://sutrans.rs/",
-    "error": "HTTPSConnectionPool(host='sutrans.rs', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'sutrans.rs'. (_ssl.c:1018)\")))"
+    "error": "HTTPSConnectionPool(host='sutrans.rs', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='sutrans.rs', port=443) at 0x7fee86b2b510>, 'Connection to sutrans.rs timed out. (connect timeout=8)'))"
   },
   {
     "id": "palic-ludas",
