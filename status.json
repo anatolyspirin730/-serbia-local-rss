@@ -71,9 +71,9 @@
   },
   {
     "id": "sutrans",
-    "status": "fetch_failed",
+    "status": "ssl_error",
     "url": "https://sutrans.rs/",
-    "error": "HTTPSConnectionPool(host='sutrans.rs', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='sutrans.rs', port=443) at 0x7fee86b2b510>, 'Connection to sutrans.rs timed out. (connect timeout=8)'))"
+    "error": "HTTPSConnectionPool(host='sutrans.rs', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'sutrans.rs'. (_ssl.c:1018)\")))"
   },
   {
     "id": "palic-ludas",
@@ -144,12 +144,10 @@
   },
   {
     "id": "maglocistac-subotica",
-    "status": "native_feed_verified",
-    "url": "https://www.maglocistac.rs/feed",
-    "feed": {
-      "format": "rss",
-      "items": 30
-    }
+    "status": "needs_custom_parser",
+    "empty_feeds": [],
+    "reason": "No trustworthy dated articles found; no feed fabricated",
+    "next_action": "site-specific parser or official alternate source required"
   },
   {
     "id": "suboticke",
@@ -201,12 +199,10 @@
   },
   {
     "id": "maglocistac-all",
-    "status": "native_feed_verified",
-    "url": "https://www.maglocistac.rs/feed",
-    "feed": {
-      "format": "rss",
-      "items": 30
-    }
+    "status": "needs_custom_parser",
+    "empty_feeds": [],
+    "reason": "No trustworthy dated articles found; no feed fabricated",
+    "next_action": "site-specific parser or official alternate source required"
   },
   {
     "id": "palic-zoo",
