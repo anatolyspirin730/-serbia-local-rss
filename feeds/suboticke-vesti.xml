@@ -5,7 +5,13 @@
     <link>https://suboticke.rs/tema/srbija/vesti/</link>
     <description>Новости: Subotičke — Vesti</description>
     <language>sr</language>
-    <lastBuildDate>Thu, 24 Dec 2026 10:16:25 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 18:20:34 +0100</lastBuildDate>
+    <item>
+      <title>Predstavljen Bunjevački kalendar za 2027. godinu: Više od tri decenije čuvanja pisane reči</title>
+      <link>https://suboticke.rs/bunjevacki-kalendar-2027-subotica/</link>
+      <guid isPermaLink="true">https://suboticke.rs/bunjevacki-kalendar-2027-subotica/</guid>
+      <pubDate>Thu, 24 Dec 2026 18:20:34 +0100</pubDate>
+    </item>
     <item>
       <title>Gradsko veće: Više od 24 miliona dinara za izgradnju kanalizacije u dve subotičke ulice</title>
       <link>https://suboticke.rs/subotica-izgradnja-kanalizacije-24-miliona-dinara/</link>
@@ -205,10 +211,16 @@
       <pubDate>Fri, 18 Dec 2026 15:05:45 +0100</pubDate>
     </item>
     <item>
-      <title>NPS predložio dodatnih milion dinara za svaku mesnu zajednicu i četvorogodišnji plan asfaltiranja ulica</title>
-      <link>https://suboticke.rs/nps-subotica-predlozi-budzet-2027-mesne-zajednice/</link>
-      <guid isPermaLink="true">https://suboticke.rs/nps-subotica-predlozi-budzet-2027-mesne-zajednice/</guid>
-      <pubDate>Fri, 18 Dec 2026 14:10:16 +0100</pubDate>
+      <title>Besplatna filmska škola u Subotici: Od ideje i scenarija do sopstvenog filma</title>
+      <link>https://suboticke.rs/besplatna-filmska-skola-subotica-2027/</link>
+      <guid isPermaLink="true">https://suboticke.rs/besplatna-filmska-skola-subotica-2027/</guid>
+      <pubDate>Thu, 24 Dec 2026 14:45:19 +0100</pubDate>
+    </item>
+    <item>
+      <title>Promocija knjige „Znameniti Srbi u Subotici“ 29. decembra u palati Manojlović</title>
+      <link>https://suboticke.rs/znameniti-srbi-u-subotici-zoran-veljanovic-promocija/</link>
+      <guid isPermaLink="true">https://suboticke.rs/znameniti-srbi-u-subotici-zoran-veljanovic-promocija/</guid>
+      <pubDate>Thu, 24 Dec 2026 14:43:13 +0100</pubDate>
     </item>
   </channel>
 </rss>
