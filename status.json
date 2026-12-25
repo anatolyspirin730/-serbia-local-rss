@@ -59,13 +59,16 @@
     "id": "toplana",
     "status": "fetch_failed",
     "url": "https://toplanasubotica.co.rs/",
-    "error": "HTTPSConnectionPool(host='toplanasubotica.co.rs', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='toplanasubotica.co.rs', port=443) at 0x7f236261fad0>, 'Connection to toplanasubotica.co.rs timed out. (connect timeout=8)'))"
+    "error": "HTTPSConnectionPool(host='toplanasubotica.co.rs', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='toplanasubotica.co.rs', port=443) at 0x7f38cd8ad110>, 'Connection to toplanasubotica.co.rs timed out. (connect timeout=8)'))"
   },
   {
     "id": "suboticagas",
-    "status": "fetch_failed",
-    "url": "https://suboticagas.co.rs/",
-    "error": "HTTPSConnectionPool(host='suboticagas.co.rs', port=443): Read timed out. (read timeout=20)"
+    "status": "native_feed_verified",
+    "url": "https://suboticagas.co.rs/feed/",
+    "feed": {
+      "format": "rss",
+      "items": 8
+    }
   },
   {
     "id": "sutrans",
@@ -160,7 +163,7 @@
     "url": "https://anatolyspirin730.github.io/-serbia-local-rss/feeds/suboticke-vesti.xml",
     "feed": {
       "format": "rss",
-      "items": 36
+      "items": 35
     }
   },
   {
