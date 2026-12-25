@@ -59,16 +59,13 @@
     "id": "toplana",
     "status": "fetch_failed",
     "url": "https://toplanasubotica.co.rs/",
-    "error": "HTTPSConnectionPool(host='toplanasubotica.co.rs', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='toplanasubotica.co.rs', port=443) at 0x7f4820a4dd10>, 'Connection to toplanasubotica.co.rs timed out. (connect timeout=8)'))"
+    "error": "HTTPSConnectionPool(host='toplanasubotica.co.rs', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='toplanasubotica.co.rs', port=443) at 0x7f236261fad0>, 'Connection to toplanasubotica.co.rs timed out. (connect timeout=8)'))"
   },
   {
     "id": "suboticagas",
-    "status": "native_feed_verified",
-    "url": "https://suboticagas.co.rs/feed/",
-    "feed": {
-      "format": "rss",
-      "items": 8
-    }
+    "status": "fetch_failed",
+    "url": "https://suboticagas.co.rs/",
+    "error": "HTTPSConnectionPool(host='suboticagas.co.rs', port=443): Read timed out. (read timeout=20)"
   },
   {
     "id": "sutrans",
@@ -150,10 +147,12 @@
   },
   {
     "id": "maglocistac-subotica",
-    "status": "needs_custom_parser",
-    "empty_feeds": [],
-    "reason": "No trustworthy dated articles found; no feed fabricated",
-    "next_action": "site-specific parser or official alternate source required"
+    "status": "native_feed_verified",
+    "url": "https://www.maglocistac.rs/feed",
+    "feed": {
+      "format": "rss",
+      "items": 30
+    }
   },
   {
     "id": "suboticke",
@@ -205,10 +204,12 @@
   },
   {
     "id": "maglocistac-all",
-    "status": "needs_custom_parser",
-    "empty_feeds": [],
-    "reason": "No trustworthy dated articles found; no feed fabricated",
-    "next_action": "site-specific parser or official alternate source required"
+    "status": "native_feed_verified",
+    "url": "https://www.maglocistac.rs/feed",
+    "feed": {
+      "format": "rss",
+      "items": 30
+    }
   },
   {
     "id": "palic-zoo",
