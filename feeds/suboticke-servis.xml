@@ -5,7 +5,13 @@
     <link>https://suboticke.rs/tema/subotica/servisne-informacije/</link>
     <description>Новости: Subotičke — Servisne informacije</description>
     <language>sr</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:20:56 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 08:43:45 +0100</lastBuildDate>
+    <item>
+      <title>Vreme u Subotici: Hladno i oblačno, na snazi žuti meteoalarm</title>
+      <link>https://suboticke.rs/vreme-subotica-27-decembar-2026/</link>
+      <guid isPermaLink="true">https://suboticke.rs/vreme-subotica-27-decembar-2026/</guid>
+      <pubDate>Sun, 27 Dec 2026 08:32:41 +0100</pubDate>
+    </item>
     <item>
       <title>Danas, 25. decembar: Do sedam stepeni, besplatan parking i izmenjeno radno vreme</title>
       <link>https://suboticke.rs/servisne-informacije-subotica-25-decembar-2026/</link>
@@ -205,22 +211,16 @@
       <pubDate>Wed, 02 Dec 2026 12:44:10 +0100</pubDate>
     </item>
     <item>
-      <title>2. decembar: Mraz, moguća poledica i deo centra bez vode</title>
-      <link>https://suboticke.rs/servisne-informacije-subotica-2-decembar-2026/</link>
-      <guid isPermaLink="true">https://suboticke.rs/servisne-informacije-subotica-2-decembar-2026/</guid>
-      <pubDate>Wed, 02 Dec 2026 09:43:20 +0100</pubDate>
+      <title>Predsednički izbori: U Subotici se glasa na 102 biračka mesta</title>
+      <link>https://suboticke.rs/predsednicki-izbori-subotica-27-decembar-2026/</link>
+      <guid isPermaLink="true">https://suboticke.rs/predsednicki-izbori-subotica-27-decembar-2026/</guid>
+      <pubDate>Sun, 27 Dec 2026 08:43:45 +0100</pubDate>
     </item>
     <item>
-      <title>Božićne žurke, koncerti i humanitarno veče za Barič</title>
-      <link>https://suboticke.rs/desavanja-subotica-25-decembar-2026/</link>
-      <guid isPermaLink="true">https://suboticke.rs/desavanja-subotica-25-decembar-2026/</guid>
-      <pubDate>Fri, 25 Dec 2026 00:19:05 +0100</pubDate>
-    </item>
-    <item>
-      <title>U ponoć počinje izborna tišina: U nedelju Srbija bira predsednika</title>
-      <link>https://suboticke.rs/izborna-tisina-predsednicki-izbori-27-decembar-2026/</link>
-      <guid isPermaLink="true">https://suboticke.rs/izborna-tisina-predsednicki-izbori-27-decembar-2026/</guid>
-      <pubDate>Thu, 24 Dec 2026 18:27:44 +0100</pubDate>
+      <title>Uhapšena trojica Subotičana zbog razbojništva i napada na Prozivci</title>
+      <link>https://suboticke.rs/uhapseni-zbog-razbojnistva-i-napada-na-prozivci/</link>
+      <guid isPermaLink="true">https://suboticke.rs/uhapseni-zbog-razbojnistva-i-napada-na-prozivci/</guid>
+      <pubDate>Sat, 26 Dec 2026 19:09:47 +0100</pubDate>
     </item>
   </channel>
 </rss>
