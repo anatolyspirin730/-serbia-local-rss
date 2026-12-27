@@ -5,7 +5,19 @@
     <link>https://suboticke.rs/tema/srbija/vesti/</link>
     <description>Новости: Subotičke — Vesti</description>
     <language>sr</language>
-    <lastBuildDate>Sun, 27 Dec 2026 16:41:50 +0100</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 21:08:24 +0100</lastBuildDate>
+    <item>
+      <title>Zatvorena birališta: U Subotici glasalo 26,8 odsto birača</title>
+      <link>https://suboticke.rs/izlaznost-na-predsednickim-izborima-u-subotici/</link>
+      <guid isPermaLink="true">https://suboticke.rs/izlaznost-na-predsednickim-izborima-u-subotici/</guid>
+      <pubDate>Sun, 27 Dec 2026 21:08:24 +0100</pubDate>
+    </item>
+    <item>
+      <title>U Subotici do 18 časova glasalo 24,92 odsto birača</title>
+      <link>https://suboticke.rs/subotica-izlaznost-do-18-casova-predsednicki-izbori-2026/</link>
+      <guid isPermaLink="true">https://suboticke.rs/subotica-izlaznost-do-18-casova-predsednicki-izbori-2026/</guid>
+      <pubDate>Sun, 27 Dec 2026 18:35:52 +0100</pubDate>
+    </item>
     <item>
       <title>U Subotici do 16 časova glasalo 20,07 odsto birača, znatno manje nego 2022. godine</title>
       <link>https://suboticke.rs/subotica-izlaznost-do-16-casova-predsednicki-izbori-2026/</link>
@@ -197,30 +209,6 @@
       <link>https://suboticke.rs/turisticki-vodici-subotica-humanitarna-setnja-za-baric/</link>
       <guid isPermaLink="true">https://suboticke.rs/turisticki-vodici-subotica-humanitarna-setnja-za-baric/</guid>
       <pubDate>Mon, 21 Dec 2026 12:12:53 +0100</pubDate>
-    </item>
-    <item>
-      <title>„Betlehem“ Blaška Rajića iz 1913. godine dobio drugo izdanje</title>
-      <link>https://suboticke.rs/betlehem-blasko-rajic-1913-drugo-izdanje/</link>
-      <guid isPermaLink="true">https://suboticke.rs/betlehem-blasko-rajic-1913-drugo-izdanje/</guid>
-      <pubDate>Mon, 21 Dec 2026 08:41:53 +0100</pubDate>
-    </item>
-    <item>
-      <title>Ponedeljak: Oblačno i toplo, isključenja struje i ispiranje vodovodne mreže</title>
-      <link>https://suboticke.rs/servisne-informacije-subotica-21-decembar/</link>
-      <guid isPermaLink="true">https://suboticke.rs/servisne-informacije-subotica-21-decembar/</guid>
-      <pubDate>Mon, 21 Dec 2026 08:29:25 +0100</pubDate>
-    </item>
-    <item>
-      <title>Šta će biti skuplje od januara 2027. godine: Veće putarine i porez na imovinu, struja i gas još pod znakom pitanja</title>
-      <link>https://suboticke.rs/nove-cene-poskupljenja-2027-subotica-srbija/</link>
-      <guid isPermaLink="true">https://suboticke.rs/nove-cene-poskupljenja-2027-subotica-srbija/</guid>
-      <pubDate>Sun, 27 Dec 2026 16:12:11 +0100</pubDate>
-    </item>
-    <item>
-      <title>Predsednički izbori: U Subotici do 10 časova glasalo 5,04 odsto birača</title>
-      <link>https://suboticke.rs/predsednicki-izbori-subotica-izlaznost-do-10-casova/</link>
-      <guid isPermaLink="true">https://suboticke.rs/predsednicki-izbori-subotica-izlaznost-do-10-casova/</guid>
-      <pubDate>Sun, 27 Dec 2026 10:41:16 +0100</pubDate>
     </item>
   </channel>
 </rss>
