@@ -5,7 +5,7 @@
     <link>https://www.subotica.com/vesti</link>
     <description>Новости: Subotica.com — Vesti</description>
     <language>sr</language>
-    <lastBuildDate>Tue, 29 Dec 2026 13:04:00 +0100</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:00:00 +0100</lastBuildDate>
     <item>
       <title>Odbojka: Spartak i njegovi navijači ulepšali praznike deci „Kolevke“</title>
       <link>https://www.subotica.com/vesti/odbojka-spartak-i-njegovi-navijaci-ulepsali-praznike-deci-kolevke-id55846.html</link>
@@ -29,6 +29,12 @@
       <link>https://www.subotica.com/vesti/iz-stampe-izasla-druga-knjiga-subotickog-zbornika-nova-rukovet-id55843.html</link>
       <guid isPermaLink="true">https://www.subotica.com/vesti/iz-stampe-izasla-druga-knjiga-subotickog-zbornika-nova-rukovet-id55843.html</guid>
       <pubDate>Tue, 29 Dec 2026 10:20:00 +0100</pubDate>
+    </item>
+    <item>
+      <title>Topao kraj godine, za novogodišnju noć vetar i moguća kiša</title>
+      <link>https://www.subotica.com/vesti/topao-kraj-godine-za-novogodisnju-noc-vetar-i-moguca-kisa-id55847.html</link>
+      <guid isPermaLink="true">https://www.subotica.com/vesti/topao-kraj-godine-za-novogodisnju-noc-vetar-i-moguca-kisa-id55847.html</guid>
+      <pubDate>Tue, 29 Dec 2026 20:00:00 +0100</pubDate>
     </item>
     <item>
       <title>Zviždaljka: Petarde u Tavankutu, problemi sa parkiranjem, udarne rupe i klima uređaji na fasadama</title>
@@ -143,12 +149,6 @@
       <link>https://www.subotica.com/vesti/sutra-predsednicki-izbori-u-subotici-glasanje-na-102-biracka-mesta-id55824.html</link>
       <guid isPermaLink="true">https://www.subotica.com/vesti/sutra-predsednicki-izbori-u-subotici-glasanje-na-102-biracka-mesta-id55824.html</guid>
       <pubDate>Sat, 26 Dec 2026 15:06:00 +0100</pubDate>
-    </item>
-    <item>
-      <title>Mali fudbal: Završnica 53. Novogodišnjeg turnira u nedelju u Bajmoku</title>
-      <link>https://www.subotica.com/vesti/mali-fudbal-zavrsnica-53-novogodisnjeg-turnira-u-nedelju-u-bajmoku-id55821.html</link>
-      <guid isPermaLink="true">https://www.subotica.com/vesti/mali-fudbal-zavrsnica-53-novogodisnjeg-turnira-u-nedelju-u-bajmoku-id55821.html</guid>
-      <pubDate>Sat, 26 Dec 2026 11:37:00 +0100</pubDate>
     </item>
   </channel>
 </rss>
