@@ -5,7 +5,13 @@
     <link>https://suboticke.rs/tema/subotica/servisne-informacije/</link>
     <description>Новости: Subotičke — Servisne informacije</description>
     <language>sr</language>
-    <lastBuildDate>Wed, 30 Dec 2026 18:58:14 +0100</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 08:31:34 +0100</lastBuildDate>
+    <item>
+      <title>Subotica 31. decembra: Vreme, radno vreme i novogodišnja noć</title>
+      <link>https://suboticke.rs/servisne-informacije-subotica-31-decembar-2026-2/</link>
+      <guid isPermaLink="true">https://suboticke.rs/servisne-informacije-subotica-31-decembar-2026-2/</guid>
+      <pubDate>Thu, 31 Dec 2026 08:31:34 +0100</pubDate>
+    </item>
     <item>
       <title>Zabranjena upotreba vode za piće u Bajmoku!</title>
       <link>https://suboticke.rs/zabranjena-upotreba-vode-za-pice-u-bajmoku/</link>
@@ -205,22 +211,10 @@
       <pubDate>Mon, 07 Dec 2026 09:01:42 +0100</pubDate>
     </item>
     <item>
-      <title>Subotica danas na nuli, u Bačkoj narandžasti meteoalarm zbog ledene kiše</title>
-      <link>https://suboticke.rs/servisne-informacije-subotica-6-decembar-2026/</link>
-      <guid isPermaLink="true">https://suboticke.rs/servisne-informacije-subotica-6-decembar-2026/</guid>
-      <pubDate>Sun, 06 Dec 2026 09:27:33 +0100</pubDate>
-    </item>
-    <item>
       <title>SSP: Podneta krivična prijava zbog sumnje na zloupotrebe u PU „Naša radost“</title>
       <link>https://suboticke.rs/ssp-krivicna-prijava-pu-nasa-radost-subotica/</link>
       <guid isPermaLink="true">https://suboticke.rs/ssp-krivicna-prijava-pu-nasa-radost-subotica/</guid>
       <pubDate>Wed, 30 Dec 2026 18:58:14 +0100</pubDate>
-    </item>
-    <item>
-      <title>Bunjevačka baština u digitalnom obliku: Više od 240 jedinica kulturnog nasleđa</title>
-      <link>https://suboticke.rs/bkc-bajmok-digitalizacija-bunjevacke-bastine/</link>
-      <guid isPermaLink="true">https://suboticke.rs/bkc-bajmok-digitalizacija-bunjevacke-bastine/</guid>
-      <pubDate>Wed, 30 Dec 2026 17:04:28 +0100</pubDate>
     </item>
   </channel>
 </rss>
